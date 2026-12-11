@@ -37,4 +37,5 @@ Abra a URL exibida pelo terminal do Vue CLI. A API local usa `http://localhost:3
 
 ## Publicação
 
-Site público e API pública aguardam publicação. Os links serão adicionados depois que o fluxo de pedidos for validado no ambiente publicado.
+- [Site publicado na Vercel](https://dw2026-tburguer-psi.vercel.app/)
+- [API pública no Render](https://loja-de-cookies-api.onrender.com/menu) (rota do cardápio)
